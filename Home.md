@@ -10,5 +10,5 @@ Additional documentation is available as follows:
 * [[Installation|Installation]]
 * [[Security|Security]]
 * [[Web Service|Web-Service]]
-* Signed PDFs
-* Troubleshooting
+* [[Signed PDFs|Signed-PDFs]]
+* [[Troubleshooting|Troubleshooting]]
