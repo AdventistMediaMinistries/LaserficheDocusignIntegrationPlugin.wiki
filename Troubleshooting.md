@@ -12,13 +12,13 @@ When the webservice is POSTed to, the plugin code passes the received parameters
 
 Simultaneously with the database entry described, a one-time-use signature link is created and returned to the process that called the webservice. This link is valid for 30 days or until clicked, whichever happens first. If the Date/Time stamp is all 0s as shown in the example above, this is positive indication that the process has only progressed as far as step 1.
 
-###Signature link
+### Signature link
 
 When the signature link is clicked, the plugin uses the envelope ID to retrieve an embedded signing ceremony link from DocuSign, and the user's browser is redirected to it immediately. At the same time the Date/Time stamp is updated, and observing that fact in the Document History table is the only management UI indication that step 2 for a particular document is now complete.
 
 ![image](https://user-images.githubusercontent.com/39636957/53600464-7b1d6780-3b5e-11e9-8b05-9f1efe9b26a5.png)
 
-###DocuSign returns signed document
+### DocuSign returns signed document
 
 Steps 3 and 4 happen simultaneously. Once signing is complete. DocuSign calls the webhook URL configured in the envelope (see Setup Parameters tab below), passing back the finished PDF. This PDF is saved to /documents and the DB entry is updated yet again with the current Date/Time stamp, and the file name of the saved PDF. One can verify this is all complete by observing the changes to the Document History row in question as indicated in this image:
 
