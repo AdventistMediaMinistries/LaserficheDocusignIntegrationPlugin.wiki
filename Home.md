@@ -7,8 +7,8 @@ Here's a representative case: /var/www/wordpress/documents/
 For security reasons, it is highly recommended that any signed PDFs returned to /documents be removed immediately (see section on Security for a lengthier discussion). A cron job is one way to do that.
 
 Additional documentation is available as follows:
-* [Installation](https://github.com/AdventistMediaMinistries/LaserficheDocusignIntegrationPlugin/wiki/Installation)
-* Security
+* [[Installation|Installation]]
+* [[Security|Security]]
 * Web Service
 * Signed PDFs
 * Troubleshooting
