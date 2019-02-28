@@ -9,6 +9,6 @@ For security reasons, it is highly recommended that any signed PDFs returned to 
 Additional documentation is available as follows:
 * [[Installation|Installation]]
 * [[Security|Security]]
-* Web Service
+* [[Web Service|Web-Service]]
 * Signed PDFs
 * Troubleshooting
